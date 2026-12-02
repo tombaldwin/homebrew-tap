@@ -12,8 +12,8 @@
 class Candor < Formula
   desc "One-command effect analysis across every language"
   homepage "https://candor.poly.io"
-  url "https://github.com/tombaldwin/candor/archive/refs/tags/v0.44.2.tar.gz"
-  sha256 "503f433e5aee3c4e595ac21ea6a99025a34b02eb885cab54cb14e49dcd5c708a" # filled at ship by update-candor.sh
+  url "https://github.com/tombaldwin/candor/archive/refs/tags/v0.44.3.tar.gz"
+  sha256 "0b21451472e66f9597f41d7b9f3261e190c83d2cf92323365a5b67047d98ab79" # filled at ship by update-candor.sh
   license "MIT OR Apache-2.0"
 
   depends_on "curl" # candor update fetches the engine binaries
